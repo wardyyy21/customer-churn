@@ -1,0 +1,24 @@
+/* custom stylesheet for streamlit app */
+body {
+    background-color: #f0f2f6;
+}
+
+.stApp {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    color: #333333;
+}
+
+/* sidebar gradient background */
+[data-testid="stSidebar"] > div {
+    background: linear-gradient(#1b7eaf, #4c93b6);
+    color: white;
+}
+
+/* adjust widget box shadows */
+.stButton>button {
+    box-shadow: none !important;
+}
